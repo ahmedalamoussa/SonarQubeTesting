@@ -1,0 +1,20 @@
+
+# === Ajouté par Smart Code Remediation — fichiers sensibles ===
+credentials.properties
+secrets.properties
+*.credentials
+*.secret
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+aws.properties
+.aws/
+application-prod.properties
+application-prod.yml
+*.token
+private.properties
